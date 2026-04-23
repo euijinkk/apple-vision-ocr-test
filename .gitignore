@@ -1,0 +1,6 @@
+# SwiftPM build artifacts
+macos-cli-v1/.build/
+
+# Xcode / macOS noise
+DerivedData/
+.DS_Store

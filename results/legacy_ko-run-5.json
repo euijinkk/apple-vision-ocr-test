@@ -1,0 +1,51 @@
+{
+  "imagePath" : "/Users/euijinkk/Desktop/projects/second-brain/dev/ocr/fixtures/legacy_ko.png",
+  "repeatCount" : 5,
+  "runs" : [
+    {
+      "elapsedSeconds" : 0.7838319540023804,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 1
+    },
+    {
+      "elapsedSeconds" : 0.22443199157714844,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 2
+    },
+    {
+      "elapsedSeconds" : 0.2657870054244995,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 3
+    },
+    {
+      "elapsedSeconds" : 0.1975419521331787,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 4
+    },
+    {
+      "elapsedSeconds" : 0.19409096240997314,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 5
+    }
+  ]
+}

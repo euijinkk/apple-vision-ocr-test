@@ -1,0 +1,51 @@
+{
+  "imagePath" : "/Users/euijinkk/Desktop/projects/second-brain/dev/ocr/fixtures/IMG_5676.png",
+  "repeatCount" : 5,
+  "runs" : [
+    {
+      "elapsedSeconds" : 0.808864951133728,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 1
+    },
+    {
+      "elapsedSeconds" : 0.19187700748443604,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 2
+    },
+    {
+      "elapsedSeconds" : 0.1940009593963623,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 3
+    },
+    {
+      "elapsedSeconds" : 0.19832003116607666,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 4
+    },
+    {
+      "elapsedSeconds" : 0.18409502506256104,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "4시간 2분"
+      },
+      "run" : 5
+    }
+  ]
+}

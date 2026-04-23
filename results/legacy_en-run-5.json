@@ -1,0 +1,51 @@
+{
+  "imagePath" : "/Users/euijinkk/Desktop/projects/second-brain/dev/ocr/fixtures/legacy_en.png",
+  "repeatCount" : 5,
+  "runs" : [
+    {
+      "elapsedSeconds" : 0.7008029222488403,
+      "result" : {
+        "dateLabel" : "Yesterday, April 22",
+        "ok" : true,
+        "usageText" : "4h 2m"
+      },
+      "run" : 1
+    },
+    {
+      "elapsedSeconds" : 0.2862130403518677,
+      "result" : {
+        "dateLabel" : "Yesterday, April 22",
+        "ok" : true,
+        "usageText" : "4h 2m"
+      },
+      "run" : 2
+    },
+    {
+      "elapsedSeconds" : 0.2129230499267578,
+      "result" : {
+        "dateLabel" : "Yesterday, April 22",
+        "ok" : true,
+        "usageText" : "4h 2m"
+      },
+      "run" : 3
+    },
+    {
+      "elapsedSeconds" : 0.22589898109436035,
+      "result" : {
+        "dateLabel" : "Yesterday, April 22",
+        "ok" : true,
+        "usageText" : "4h 2m"
+      },
+      "run" : 4
+    },
+    {
+      "elapsedSeconds" : 0.2079610824584961,
+      "result" : {
+        "dateLabel" : "Yesterday, April 22",
+        "ok" : true,
+        "usageText" : "4h 2m"
+      },
+      "run" : 5
+    }
+  ]
+}

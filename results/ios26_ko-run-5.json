@@ -1,0 +1,51 @@
+{
+  "imagePath" : "/Users/euijinkk/Desktop/projects/second-brain/dev/ocr/fixtures/ios26_ko.png",
+  "repeatCount" : 5,
+  "runs" : [
+    {
+      "elapsedSeconds" : 0.796455979347229,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "15시간 2분"
+      },
+      "run" : 1
+    },
+    {
+      "elapsedSeconds" : 0.20023393630981445,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "15시간 2분"
+      },
+      "run" : 2
+    },
+    {
+      "elapsedSeconds" : 0.20614409446716309,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "15시간 2분"
+      },
+      "run" : 3
+    },
+    {
+      "elapsedSeconds" : 0.25049400329589844,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "15시간 2분"
+      },
+      "run" : 4
+    },
+    {
+      "elapsedSeconds" : 0.21400701999664307,
+      "result" : {
+        "dateLabel" : "어제, 4월 22일",
+        "ok" : true,
+        "usageText" : "15시간 2분"
+      },
+      "run" : 5
+    }
+  ]
+}

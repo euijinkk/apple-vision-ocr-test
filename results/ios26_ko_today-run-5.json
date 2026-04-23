@@ -1,0 +1,46 @@
+{
+  "imagePath" : "/Users/euijinkk/Desktop/projects/second-brain/dev/ocr/fixtures/ios26_ko_today.png",
+  "repeatCount" : 5,
+  "runs" : [
+    {
+      "elapsedSeconds" : 0.7266409397125244,
+      "result" : {
+        "ok" : false,
+        "reason" : "summary_date_missing"
+      },
+      "run" : 1
+    },
+    {
+      "elapsedSeconds" : 0.21564996242523193,
+      "result" : {
+        "ok" : false,
+        "reason" : "summary_date_missing"
+      },
+      "run" : 2
+    },
+    {
+      "elapsedSeconds" : 0.21007394790649414,
+      "result" : {
+        "ok" : false,
+        "reason" : "summary_date_missing"
+      },
+      "run" : 3
+    },
+    {
+      "elapsedSeconds" : 0.19014108180999756,
+      "result" : {
+        "ok" : false,
+        "reason" : "summary_date_missing"
+      },
+      "run" : 4
+    },
+    {
+      "elapsedSeconds" : 0.23062801361083984,
+      "result" : {
+        "ok" : false,
+        "reason" : "summary_date_missing"
+      },
+      "run" : 5
+    }
+  ]
+}
